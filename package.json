@@ -1,16 +1,16 @@
 {
-  "name": "dsh-voice-to-text",
-  "version": "0.3.0",
+  "name": "dsh-space-talk",
+  "version": "0.3.1",
   "private": true,
-  "description": "DSH 语音转文字插件：在输入框按住空格说话、松开转写，短按空格仍是普通空格；内置 X-ASR、SenseVoice、FunASR-Nano、Paraformer 多个轻量本地模型并支持自定义模型链接，可选云端 ASR 与 LLM 润色。Voice-to-text for DeepSeek Harness: hold Space in the composer, release to transcribe, and a tap still inserts a space. Built-in X-ASR, SenseVoice, FunASR-Nano and Paraformer lightweight local models, plus a custom-model option; optional cloud ASR and polish.",
+  "description": "DSH 语音转文字插件：按住空格说话、松开转写，短按仍是空格；可选本地、自动、浏览器或云端识别、多个本地模型或自定义模型，并可调整热键、录音提示、热词与 LLM 润色。Voice input for DeepSeek Harness: hold Space to talk, release to transcribe, and a quick tap stays a space; choose local, auto, browser, or cloud recognition, several local models or a custom model, and configure hotkeys, recording indicator, hot words, and LLM polish.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ydgintm/dsh-voice-to-text.git"
+    "url": "git+https://github.com/Ydgintm/dsh-space-talk.git"
   },
-  "homepage": "https://github.com/Ydgintm/dsh-voice-to-text#readme",
+  "homepage": "https://github.com/Ydgintm/dsh-space-talk#readme",
   "bugs": {
-    "url": "https://github.com/Ydgintm/dsh-voice-to-text/issues"
+    "url": "https://github.com/Ydgintm/dsh-space-talk/issues"
   },
   "type": "module",
   "main": "lib/index.js",
@@ -25,9 +25,11 @@
     "lib",
     "locale",
     "docs",
+    "assets",
     "cordis.patch.yml",
     "LICENSE",
     "README.md",
+    "screenshots.json",
     "icon.svg"
   ],
   "optionalDependencies": {
@@ -65,12 +67,20 @@
   "keywords": [
     "dsh",
     "dsh-plugin",
+    "space-talk",
     "voice-input",
     "push-to-talk",
     "space-to-talk",
     "speech-to-text",
+    "voice-to-text",
     "asr",
     "x-asr",
+    "sensevoice",
+    "funasr",
+    "paraformer",
+    "custom-model",
+    "llm-polish",
+    "multilingual",
     "chinese"
   ],
   "engines": {

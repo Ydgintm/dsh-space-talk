@@ -1,4 +1,4 @@
-# dsh-voice-to-text
+# dsh-space-talk
 
 在 DSH 会话输入框里长按空格说话，松开自动转写。短按空格仍然是一个普通空格。
 
@@ -55,7 +55,7 @@
 
 ## 保留的能力
 
-沿用原 dsh-voice-scribe 的服务端与客户端能力：浏览器 Web Speech、OpenAI 兼容云端 ASR 服务链、热词替换表、LLM 润色、麦克风设备选择、录音电平、实时预览（本地引擎）、失败时保留恢复稿。服务端设置保存于 `$DSH_HOME/voice-to-text.json`；API 前缀为 `/voice-to-text`；插件行 id 为 `voice-to-text`。
+沿用原 dsh-voice-scribe 的服务端与客户端能力：浏览器 Web Speech、OpenAI 兼容云端 ASR 服务链、热词替换表、LLM 润色、麦克风设备选择、录音电平、实时预览（本地引擎）、失败时保留恢复稿。仓库与包名已改为 `dsh-space-talk`；为兼容既有安装，内部 API 前缀仍为 `/voice-to-text`，插件行 id 仍为 `voice-to-text`，浏览器存储键与宿主设置文件仍沿用 `voice-to-text`。
 
 ## 已知限制
 

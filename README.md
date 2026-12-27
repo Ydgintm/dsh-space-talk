@@ -1,8 +1,8 @@
-# dsh-voice-to-text
+# dsh-space-talk
 
-在 DeepSeek Harness（DSH）输入框里**长按空格说话，松开自动转写**；短按空格仍然是普通空格。
+**把语音输入接进 DeepSeek Harness（DSH）的输入框：按住空格说话，松开即转写；短按空格仍是普通空格。** 识别引擎（本地/自动/浏览器/云端）、本地模型（X-ASR/SenseVoice/FunASR-Nano/Paraformer/自定义）、热键与触发方式、录音提示、识别语言、麦克风、热词和 LLM 润色均可自由调整。
 
-Voice input for DeepSeek Harness: **hold Space in the composer to talk, release to transcribe**; a quick tap still inserts a normal space.
+**Voice input for the DeepSeek Harness (DSH) composer: hold Space to talk, release to transcribe; a quick tap still inserts a normal space.** Choose local, auto, browser, or cloud recognition; X-ASR, SenseVoice, FunASR-Nano, Paraformer, or a custom local model; and configure hotkeys, trigger mode, recording indicator position, recognition language, microphone, hot-word replacements, and LLM polish.
 
 **中文** | [English](#english)
 
@@ -39,7 +39,7 @@ Custom model form: choose a model family and paste direct links for the model fi
 
 ### 安装
 
-在 DSH 侧边栏打开 **Plugins → Add plugin**，填入 `https://github.com/Ydgintm/dsh-voice-to-text`；或者把本地项目目录作为插件安装来源。安装后刷新一次页面。
+在 DSH 侧边栏打开 **Plugins → Add plugin**，填入 `https://github.com/Ydgintm/dsh-space-talk`；或者把本地项目目录作为插件安装来源。安装后刷新一次页面。
 
 所选本地模型会在第一次使用时自动下载到 `$DSH_HOME/voice/` 下各自的目录（默认 `~/.dsh/voice/`）。设置页会显示每个模型的大小、状态和下载进度，也可以手动下载或取消。
 
@@ -114,7 +114,7 @@ Custom model form: choose a model family and paste direct links for the model fi
 
 ### What it does
 
-`dsh-voice-to-text` adds hands-free dictation to the DeepSeek Harness composer. Hold Space for about 320 ms to start recording, then release to insert the transcript at the caret. A short Space press remains an ordinary space.
+`dsh-space-talk` adds hands-free dictation to the DeepSeek Harness composer. Hold Space for about 320 ms to start recording, then release to insert the transcript at the caret. A short Space press remains an ordinary space.
 
 A floating recording bar appears at the bottom of the DSH page while you speak:
 
@@ -126,7 +126,7 @@ It can also be switched to the top of the page.
 
 ### Install
 
-In the DSH sidebar, open **Plugins → Add plugin** and enter `https://github.com/Ydgintm/dsh-voice-to-text`, or install the local project directory. Refresh the page after installation.
+In the DSH sidebar, open **Plugins → Add plugin** and enter `https://github.com/Ydgintm/dsh-space-talk`, or install the local project directory. Refresh the page after installation.
 
 The selected local model is downloaded on first use to its own directory under `$DSH_HOME/voice/` (normally `~/.dsh/voice/`). Settings show each model's size, status and download progress, with manual download/cancel controls.
 

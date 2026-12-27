@@ -2,4 +2,4 @@
 # /voice-to-text routes; the browser half is picked up through dsh.client.
 - insert:
     - id: voice-to-text
-      name: 'dsh-voice-to-text'
+      name: 'dsh-space-talk'
