@@ -1,0 +1,5 @@
+# Register the hold-Space voice-input plugin. The Host half owns the
+# /voice-to-text routes; the browser half is picked up through dsh.client.
+- insert:
+    - id: voice-to-text
+      name: 'dsh-voice-to-text'

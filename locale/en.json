@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Voice to text",
+    "description": "Voice input for the DSH composer: hold Space to record, release to transcribe into the draft. A short tap remains an ordinary space. While recording, a floating bar at the bottom or top of the page offers cancel, live levels and stop-and-transcribe. Built-in X-ASR, SenseVoice, FunASR-Nano and Paraformer lightweight local models, plus a custom-model option; optional browser/cloud ASR, hot words and polish."
+  }
+}
